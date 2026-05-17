@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!-- DOCTYPE html INDICA QUE NUESTRO CODIGO ES HTML-->
+<html>
+<!-- html INDICA QUE ES LA RAIZ DEL DOCUMENTO HTML-->
+<head>
+    <!-- head CARACTERISTICAS DE NUESTRA WEB-->
+    <title>PDF ANTEIKU REGISTRO DE PEDIDOS Y GANANCIAS</title>
+    <!-- title EL TITULO DE NUESTRA PAGINA WEB-->
+    <style> 
+    table.border{
+        border-collapse:collapse;
+    }
+    table.border th{
+    padding:5px;
+    border:2px solid black;
+    }
+    table.border td{
+    padding:5px;
+    border:2px solid black;
+    }
+    </style>
+    <!-- style EL ESTILO DE LA TABLA-->
+</head>
+<body>
+        <!-- body CONTENIDO DE NUESTRA WEB-->
+    <p align="center">
+        <!-- align SIGNIFICA QUE NUESTRO PARRAFO ESTE CENTRADO-->
+        <!-- p SIGNIFICA ES UN PARRAFO-->   
+        Registro de pedidos y ganacias
+    </p>
+
+    <table border="1" style="width:100%">
+        <!-- table SIGNIFICA, ES UNA TABLA QUE SE VA A CREAR-->
+        <tr>
+            <!-- tr SIGNIFICA QUE ES UNA FILA DE UNA TABLA-->
+            <td style="width:19%"></td>
+            <td style="width:45%" align = "center">
+                <table>
+                    <tr><td align="center">ANTEIKU COFFEEE</td></tr>
+                    <tr><td align="center">Direccion: 20th Ward District</td></tr>
+                    <tr><td align="center">Telefono: ???</td></tr>
+                </table>
+            </td>
+            <td style_"width:36%">
+                <table style="width:100%">
+                    <tr><td>Ruc: 022823</td></tr>
+                    <tr><td>BOLETA</td></tr>
+                    <tr><td >NRO: 2209</td></tr>
+                    <!-- td DEFINIR ELEMENTOS ESTANDARES QUE SE ENCUENTRA DENTRO DE NUESTRAS CELDAS DE LA TABLA-->
+                </table>
+            </td>
+        </tr>
+
+        <tr><td colspan="3" height="20"></td></tr>
+
+        <tr>
+            <td colspan="2">
+                <table style="width:100%;">
+                    <tr>
+                        <td colspan="1" style="width:60%;">CREACION DEL REGISTRO</td>
+                    </tr>
+                    <tr>
+                        <td colspan="1" style="width: 20%;">Fecha:</td>  
+                        <td colspan="1" style="width:30%;border-bottom:1px solid black;">@FECHA</td>
+                        <td colspan="1" style="width: 20%;">Hora:</td>  
+                        <td colspan="1" style="width:30%;border-bottom:1px solid black;">@HORA</td>
+                    </tr>
+                </table>
+            </td>
+
+        </tr>
+
+        <tr>
+            <td colspan="3">
+                <table class="border" style="width:100%">
+                    
+                    <thead style="background-color:green">
+                        <!-- thead INDICA QUE ES LA CABEZERA DE NUESTRA TABLA-->
+                        <tr>
+                            <!-- tr INDICA UNA FILA QUE SE AGREGA A MI TABLA-->
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Orden del pedido</th>
+                            <th>Cantidad</th>
+                            <th>Precio a pagar</th>
+                            <!-- th INDICA UNA O VARIAS COLUMNAS QUE SE INGRESAN EN NUESTRA TABLA-->
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @FILAS
+                        <tr>
+                            <td style="border: 0px !important"></td>
+                            <td style="border: 0px !important"></td>
+                            <td style="border: 0px !important"></td>
+                            <td align="right">Total: </td>
+                            <td>@TOTAL</td>
+                        </tr>
+                    </tbody>
+                    
+                </table>
+            </td>
+        </tr>
+
+    </table>
+</body>
+</html>
